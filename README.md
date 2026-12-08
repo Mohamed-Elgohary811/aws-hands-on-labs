@@ -7,7 +7,8 @@ the labs I build myself, with screenshots and notes for each one.
 
 | # | Lab | Service | What I practiced |
 |---|-----|---------|------------------|
-| 1 | [Creating an S3 Bucket](02-s3/01-create-bucket/) | Amazon S3 | Creating a general purpose bucket and choosing a region |
+| 1 | [Creating an IAM User](01-iam/) | AWS IAM | Creating a user, attaching permissions, and verifying access with the AWS CLI |
+| 2 | [Creating an S3 Bucket](02-s3-bucket/) | Amazon S3 | Creating a bucket, adding a folder, and uploading an object |
 
 ## Repository Structure
 
