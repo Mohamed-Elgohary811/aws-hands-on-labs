@@ -9,7 +9,7 @@ Create an IAM user, attach permissions, and verify its access key with the AWS C
 ![User created](IAM-User-images/01-user-created.png)
 
 ### 2. Permissions Attached
-![Permissions](IAM-User-images/02-permissions-attached.png)
+![Permissions](IAM-User-images/02-set-permissions.png)
 
 ### 3. Choosing Access Key Use Case
 ![Use case](IAM-User-images/03-access-key-use-case.png)
