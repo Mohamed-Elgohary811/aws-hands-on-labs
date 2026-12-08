@@ -8,17 +8,17 @@ Create an S3 bucket, add a folder, and upload an object to it.
 ### 1. Bucket Created
 Created a general purpose bucket in Europe (Stockholm) `eu-north-1`.
 
-![Bucket created](images/01-bucket-created.png)
+![Bucket created](S3-Bucket-images/01-bucket-created.png)
 
 ### 2. Folder Created
 Added a folder named `my pictures/` to organize objects.
 
-![Folder created](images/02-folder-created.png)
+![Folder created](S3-Bucket-images/02-folder-created.png)
 
 ### 3. Object Uploaded
 Uploaded a JPG image (75.2 KB) using the Standard storage class.
 
-![Object uploaded](images/03-object-uploaded.png)
+![Object uploaded](S3-Bucket-images/03-object-uploaded.png)
 
 ## What I Learned
 - Bucket names must be globally unique in the shared namespace.
