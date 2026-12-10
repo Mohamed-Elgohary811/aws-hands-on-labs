@@ -9,6 +9,7 @@ the labs I build myself, with screenshots and notes for each one.
 |---|-----|---------|------------------|
 | 1 | [Creating an IAM User](01-iam/) | AWS IAM | Creating a user, attaching permissions, and verifying access with the AWS CLI |
 | 2 | [Creating an S3 Bucket](02-s3-bucket/) | Amazon S3 | Creating a bucket, adding a folder, and uploading an object |
+| 3 | [IAM Policies and Roles](03-iam-policies-roles/) | IAM, EC2, S3 | Custom policy, role for EC2, accessing S3 without access keys |
 
 ## Repository Structure
 
